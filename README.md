@@ -15,9 +15,6 @@ The goal of this project is to modernize and expand an existing WordPress-based 
 
 ## Repository Structure
 
-- `docs/` – Technical documentation, architecture notes, and research summaries
-- `configs/` – Configuration files and WordPress/server setup notes
-- `scripts/` – Helper scripts used during testing and maintenance
 - `README.md` – Project overview and usage instructions
 
 ## Objectives
